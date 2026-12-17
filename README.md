@@ -1,2 +1,2 @@
-# Ego addon us a Meteor Client Addon With Several Features 
-<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/be1d1ea4-a6fe-43ea-9290-7ce6bf231756" />
+# Ego addon Is a Meteor Client Addon With Several Features 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-N_yTSI_NX-w62FkaHhc7EJqMMD2Gt0Ijf_8xYWCAhw&s=10
